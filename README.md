@@ -1,5 +1,8 @@
 # Rollbar Cookbook
 
+> [!WARNING]
+> This repository is deprecated and will no longer be maintained.
+
 This cookbook defines a LWRP to notify deployments to Rollbar for your project.
 
 ## Attributes
